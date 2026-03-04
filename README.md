@@ -1,5 +1,7 @@
 # Lesson 6: Insurance Claims Prediction
 
+By Instructor Min Yan
+
 Simple Flask app for ML model predictions via (1) HTML Form (2) API requests.
 
 ![Website UI Screenshot](img/website-ui-screenshot.jpg)
